@@ -1,0 +1,27 @@
+{
+  "duration": 28.12,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 11.06,
+      "text": "When an agent asks to spend, Kosha checks the rules in order: identity, signature, nonce, mandate dates, merchant,"
+    },
+    {
+      "start": 11.06,
+      "end": 14.06,
+      "text": "category, caps, and risk."
+    },
+    {
+      "start": 14.06,
+      "end": 20.38,
+      "text": "In under a second, the answer is approved, declined, or needs a human."
+    },
+    {
+      "start": 20.38,
+      "end": 27.84,
+      "text": "Declines say exactly which rule failed, and every decision is recorded before a rupee moves."
+    }
+  ],
+  "full_text": "When an agent asks to spend, Kosha checks the rules in order: identity, signature, nonce, mandate dates, merchant, category, caps, and risk. In under a second, the answer is approved, declined, or needs a human. Declines say exactly which rule failed, and every decision is recorded before a rupee moves."
+}

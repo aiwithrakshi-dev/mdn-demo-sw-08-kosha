@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:01.12 --> 00:00:04.40
+Every day, AI agents get better at doing things on their own.
+
+2
+00:00:04.40 --> 00:00:07.12
+They book, they buy, they pay.
+
+3
+00:00:07.12 --> 00:00:12.48
+And the moment an agent can move money, a single bad prompt becomes a purchase nobody approved.
+
+4
+00:00:17.77 --> 00:00:25.45
+It starts with a mandate — a signed, versioned policy that says who may spend, where, on what, how much, and until when.
+
+5
+00:00:25.45 --> 00:00:28.41
+Caps per transaction, per day, per month.
+
+6
+00:00:28.41 --> 00:00:31.77
+Allowed merchants, categories, countries, and hours.
+
+7
+00:00:31.77 --> 00:00:36.25
+The organization signs it with its own key, and every change is a new version.
+
+8
+00:00:38.19 --> 00:00:46.75
+When an agent asks to spend, Kosha checks the rules in order: identity, signature, nonce, mandate dates, merchant, category, caps, and risk.
+
+9
+00:00:46.75 --> 00:00:49.15
+Category, caps, and risk.
+
+10
+00:00:49.15 --> 00:00:54.19
+In under a second, the answer is approved, declined, or needs a human.
+
+11
+00:00:54.19 --> 00:01:00.11
+Declines say exactly which rule failed, and every decision is recorded before a rupee moves.
+
+12
+00:01:02.01 --> 00:01:04.49
+Some requests are too large for a policy alone.
+
+13
+00:01:04.49 --> 00:01:10.73
+Those wait in an approvals inbox with the cart, the rule that triggered review, and the agent’s recent history.
+
+14
+00:01:10.73 --> 00:01:16.73
+A person with the right limit approves or declines, with step-up authentication, before the request expires.
+
+15
+00:01:18.66 --> 00:01:25.86
+Every decision produces a receipt: the amount, the merchant, the mandate version, and every rule with its result.
+
+16
+00:01:25.86 --> 00:01:30.50
+A hash seals the content so anyone can verify it wasn’t edited.
+
+17
+00:01:30.50 --> 00:01:33.06
+Share a link, or download a PDF.
+
+18
+00:01:33.06 --> 00:01:37.62
+The ledger records every movement twice, so the books always balance.
+
+19
+00:01:39.55 --> 00:01:44.11
+And when something feels wrong, one switch freezes every agent at once.
+
+20
+00:01:44.11 --> 00:01:49.15
+Holds stop, new requests are declined, and the incident is logged with everything else.
+
+21
+00:01:49.15 --> 00:01:54.03
+Kosha: signed mandates, real decisions, receipts for every rupee.
+
+22
+00:01:54.03 --> 00:01:57.39
+Design and development by mydesignnexus.
+

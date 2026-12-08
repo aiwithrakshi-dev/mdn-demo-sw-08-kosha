@@ -1,0 +1,4 @@
+[00:00.4 - 00:11.1] When an agent asks to spend, Kosha checks the rules in order: identity, signature, nonce, mandate dates, merchant,
+[00:11.1 - 00:14.1] category, caps, and risk.
+[00:14.1 - 00:20.4] In under a second, the answer is approved, declined, or needs a human.
+[00:20.4 - 00:27.8] Declines say exactly which rule failed, and every decision is recorded before a rupee moves.

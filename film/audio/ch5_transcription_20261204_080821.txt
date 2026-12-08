@@ -1,0 +1,4 @@
+[00:00.4 - 00:09.4] Every decision produces a receipt: the amount, the merchant, the mandate version, and every rule with its result.
+[00:09.4 - 00:15.2] A hash seals the content so anyone can verify it wasn't edited.
+[00:15.2 - 00:18.4] Share a link or download a PDF.
+[00:18.4 - 00:24.1] The ledger records every movement twice, so the books always balance.

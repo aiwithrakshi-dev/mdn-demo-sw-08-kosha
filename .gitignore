@@ -1,0 +1,13 @@
+node_modules
+node_modules/
+dist/
+client/dist/
+film/tmp/
+film/tmp
+tmp/
+*.log
+.env
+.DS_Store
+
+# regenerable full-page audit captures
+qa/audit/

@@ -1,0 +1,3 @@
+[00:00.3 - 00:03.4] Some requests are too large for a policy alone.
+[00:03.4 - 00:11.2] Those wait in an approvals inbox with the cart, the rule that triggered review, and the agent's recent history.
+[00:11.2 - 00:18.7] A person with the right limit approves or declines with step-up authentication before the request expires.

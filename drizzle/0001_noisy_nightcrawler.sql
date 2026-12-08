@@ -1,0 +1,1 @@
+ALTER TABLE `webhooks_out` ADD `secret_enc` text;

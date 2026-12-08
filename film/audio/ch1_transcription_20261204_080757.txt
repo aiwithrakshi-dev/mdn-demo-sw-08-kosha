@@ -1,0 +1,4 @@
+[00:00.4 - 00:04.5] Every day, AI agents get better at doing things on their own.
+[00:04.5 - 00:07.9] They book, they buy, they pay.
+[00:07.9 - 00:14.6] And the moment an agent can move money, a single bad prompt becomes a purchase nobody approved.
+[00:14.6 - 00:18.9] Kosha is the layer between the agent and the money.

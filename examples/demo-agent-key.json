@@ -1,0 +1,15 @@
+{
+  "private": {
+    "kty": "EC",
+    "x": "8X0Cno251dZUgGqgd0q-8cighD7NWKzPuBRbOlwBAhA",
+    "y": "2Egds9uCOUUWUbVaVA6bz61kRXvA8NzqFp0AGjLVYUE",
+    "crv": "P-256",
+    "d": "DMJb4SM49oqEmRe2DhwHDbyZNX5SibDXG05VFMK4r3I"
+  },
+  "public": {
+    "kty": "EC",
+    "x": "8X0Cno251dZUgGqgd0q-8cighD7NWKzPuBRbOlwBAhA",
+    "y": "2Egds9uCOUUWUbVaVA6bz61kRXvA8NzqFp0AGjLVYUE",
+    "crv": "P-256"
+  }
+}

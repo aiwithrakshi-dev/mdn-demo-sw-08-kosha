@@ -1,0 +1,139 @@
+/*!
+ * Kosha · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+
+@import './tokens.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  input[type='date'] {
+    min-width: 10.5rem;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper text-ink font-sans text-body;
+    font-feature-settings: 'ss01' on;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--on-primary);
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+  .hairline {
+    border-color: var(--line);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  /* Keep horizontal scrollers usable without a visible scrollbar gutter. */
+  .scroll-x {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+    -webkit-overflow-scrolling: touch;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* The single horizontal rhythm for every screen: content never touches an edge,
+     never runs past a comfortable reading width, and stays centred on wide monitors. */
+  .page-wrap {
+    @apply mx-auto w-full max-w-[1360px] px-4 sm:px-6 lg:px-8;
+  }
+  .page-stack {
+    @apply flex flex-col gap-6;
+  }
+  .card {
+    @apply rounded-xl border border-line bg-surface;
+  }
+  .card-pad {
+    @apply p-5 md:p-6;
+  }
+  .eyebrow {
+    @apply text-label uppercase tracking-[0.08em] text-ink-2;
+  }
+  .measure {
+    @apply max-w-[68ch];
+  }
+  .measure-sm {
+    @apply max-w-[56ch];
+  }
+
+  /* Tables share one type scale and vertical rhythm. */
+  .docs-prose p,
+  .docs-prose li {
+    @apply max-w-[72ch];
+  }
+
+  .data-table {
+    @apply w-full border-collapse text-left text-body-sm;
+  }
+  .data-table thead th {
+    @apply whitespace-nowrap border-b border-line bg-surface-2/70 px-4 py-2.5 text-label uppercase tracking-[0.06em] text-ink-2;
+  }
+  .data-table tbody td {
+    @apply border-b border-line/80 px-4 py-3 align-middle;
+  }
+  .data-table tbody tr:last-child td {
+    @apply border-b-0;
+  }
+  .data-table tbody tr {
+    @apply transition-colors hover:bg-surface-2/50;
+  }
+  .num {
+    @apply text-right font-mono tabular-nums;
+  }
+
+  .seal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    border: 2px double var(--seal-ring);
+    color: var(--seal-ring);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+  .ledger-rule {
+    background-image: repeating-linear-gradient(to bottom, transparent 0 47px, var(--line) 47px 48px);
+  }
+  .grain {
+    background-image: radial-gradient(rgba(22, 24, 27, 0.035) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+}

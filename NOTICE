@@ -1,0 +1,43 @@
+Kosha — spend controls for AI agents
+
+Copyright (c) 2026 mydesignnexus.
+Design and development by mydesignnexus.
+WhatsApp +91 8861 241984 · https://www.mydesignnexus.in/
+
+Simulation notice
+-----------------
+All money in Kosha is simulated. Wallets, cards, funding accounts, merchants,
+settlements, refunds and receipts are local records in a demo database. No
+payment network, bank, card issuer or merchant is contacted, and no real funds
+can move. "Simulated" labels appear in the app banner, on wallets and on
+receipts.
+
+Third-party software
+--------------------
+This project uses open-source packages listed in the pnpm lockfile, including
+React, Vite, Tailwind CSS, Radix UI, TanStack Query, Recharts, Three.js, GSAP,
+Lenis, Express, Drizzle ORM, Zod, pino, the Model Context Protocol TypeScript
+SDK and Playwright. Each package remains under its own licence; their notices
+are available in node_modules and in the lockfile's package metadata.
+
+Fonts
+-----
+Hanken Grotesk, Martian Mono, Noto Sans Kannada and Noto Sans Devanagari are
+distributed under the SIL Open Font License and bundled via @fontsource.
+
+Images and film
+---------------
+The product film is built from screenshots of this application and narration
+generated with Manus text-to-speech. It contains no stock footage and no
+third-party trademarks. The seal-and-wordmark logo is an original asset
+generated for this project.
+
+Demo data
+---------
+The seeded workspace ("Brightline Ops (demo)") is fictional. Names, email
+addresses, merchants, agents, decisions and amounts are invented for the demo
+and are not real people or companies.
+
+Contact
+-------
+mydesignnexus — https://www.mydesignnexus.in/ — WhatsApp +91 8861 241984

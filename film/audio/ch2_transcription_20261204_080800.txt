@@ -1,0 +1,4 @@
+[00:00.3 - 00:09.9] It starts with a mandate, a signed, versioned policy that says who may spend, where, on what, how much, and until when.
+[00:09.9 - 00:13.6] Caps per transaction, per day, per month.
+[00:13.6 - 00:17.8] Allowed merchants, categories, countries, and hours.
+[00:17.8 - 00:23.4] The organization signs it with its own key, and every change is a new version.

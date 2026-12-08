@@ -1,0 +1,9 @@
+{
+  "name": "@kosha/shared",
+  "version": "1.0.0",
+  "private": true,
+  "author": "mydesignnexus (https://www.mydesignnexus.in/)",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}

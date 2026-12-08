@@ -1,0 +1,70 @@
+/*!
+ * Kosha · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+
+:root {
+  --paper: #faf8f5;
+  --surface: #ffffff;
+  --surface-2: #f1eee9;
+  --line: #e2ddd5;
+  --ink: #16181b;
+  --ink-2: #62656b;
+  --primary: #9c4a22;
+  --primary-deep: #5e2c14;
+  --on-primary: #ffffff;
+  --approved: #1e7a4c;
+  --declined: #b42318;
+  --declined-solid: #b42318;
+  --waiting: #8a5d00;
+  --info: #2f5e9e;
+  --seal-ring: #9c4a22;
+  color-scheme: light;
+}
+
+/* A deliberately dark panel (terminal mock, code sample) that stays dark in both themes. */
+.panel-dark {
+  background: #141518;
+  color: #e8e6e1;
+  --paper: #e8e6e1;
+  --ink: #e8e6e1;
+  --ink-2: #a9adb3;
+  --line: #2e3238;
+  --primary: #e58a5c;
+  --approved: #4fd18f;
+}
+
+[data-theme='dark'] {
+  --paper: #0f1012;
+  --surface: #17191c;
+  --surface-2: #1f2226;
+  --line: #2e3238;
+  --ink: #ecedef;
+  --ink-2: #a2a6ad;
+  --primary: #e58a5c;
+  --primary-deep: #b3613a;
+  --on-primary: #2a1004;
+  --approved: #4fd18f;
+  --declined: #f47067;
+  --declined-solid: #b42318;
+  --waiting: #f2c14e;
+  --info: #86aeea;
+  --seal-ring: #e58a5c;
+  color-scheme: dark;
+}
+
+/* Aliases used by chart libraries, which cannot use Tailwind class names. */
+:root,
+[data-theme='dark'] {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-primary: var(--primary);
+  --color-approved: var(--approved);
+  --color-declined: var(--declined);
+  --color-waiting: var(--waiting);
+  --color-info: var(--info);
+}

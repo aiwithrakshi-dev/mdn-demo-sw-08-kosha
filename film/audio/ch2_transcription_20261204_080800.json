@@ -1,0 +1,27 @@
+{
+  "duration": 23.68,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.32,
+      "end": 9.94,
+      "text": "It starts with a mandate, a signed, versioned policy that says who may spend, where, on what, how much, and until when."
+    },
+    {
+      "start": 9.94,
+      "end": 13.6,
+      "text": "Caps per transaction, per day, per month."
+    },
+    {
+      "start": 13.6,
+      "end": 17.84,
+      "text": "Allowed merchants, categories, countries, and hours."
+    },
+    {
+      "start": 17.84,
+      "end": 23.44,
+      "text": "The organization signs it with its own key, and every change is a new version."
+    }
+  ],
+  "full_text": "It starts with a mandate, a signed, versioned policy that says who may spend, where, on what, how much, and until when. Caps per transaction, per day, per month. Allowed merchants, categories, countries, and hours. The organization signs it with its own key, and every change is a new version."
+}

@@ -1,0 +1,22 @@
+{
+  "duration": 18.96,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 3.38,
+      "text": "Some requests are too large for a policy alone."
+    },
+    {
+      "start": 3.38,
+      "end": 11.18,
+      "text": "Those wait in an approvals inbox with the cart, the rule that triggered review, and the agent's recent history."
+    },
+    {
+      "start": 11.18,
+      "end": 18.66,
+      "text": "A person with the right limit approves or declines with step-up authentication before the request expires."
+    }
+  ],
+  "full_text": "Some requests are too large for a policy alone. Those wait in an approvals inbox with the cart, the rule that triggered review, and the agent's recent history. A person with the right limit approves or declines with step-up authentication before the request expires."
+}

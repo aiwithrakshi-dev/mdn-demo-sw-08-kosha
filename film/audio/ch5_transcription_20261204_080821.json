@@ -1,0 +1,27 @@
+{
+  "duration": 24.36,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.44,
+      "end": 9.36,
+      "text": "Every decision produces a receipt: the amount, the merchant, the mandate version, and every rule with its result."
+    },
+    {
+      "start": 9.36,
+      "end": 15.16,
+      "text": "A hash seals the content so anyone can verify it wasn't edited."
+    },
+    {
+      "start": 15.16,
+      "end": 18.38,
+      "text": "Share a link or download a PDF."
+    },
+    {
+      "start": 18.38,
+      "end": 24.06,
+      "text": "The ledger records every movement twice, so the books always balance."
+    }
+  ],
+  "full_text": "Every decision produces a receipt: the amount, the merchant, the mandate version, and every rule with its result. A hash seals the content so anyone can verify it wasn't edited. Share a link or download a PDF. The ledger records every movement twice, so the books always balance."
+}
